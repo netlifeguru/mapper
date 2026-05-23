@@ -70,8 +70,7 @@ type User struct {
 }
 
 rows, err := db.Query(`
-	SELECT id, name, email, active, created_at
-	FROM users
+	SELECT * FROM users
 	ORDER BY created_at DESC
 `)
 
