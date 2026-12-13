@@ -102,7 +102,7 @@ if err != nil {
 
 Full package documentation, guides, and examples are available at:
 
-[https://netlife.guru/docs/go/mapper](https://netlife.guru/docs/go/mapper)
+[https://dev.netlife.guru/docs/go/mapper](https://dev.netlife.guru/docs/go/mapper)
 
 API reference is also available on pkg.go.dev:
 
@@ -144,9 +144,9 @@ Please read [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) before contributing or 
 
 ## Author
 
-Created and maintained by [NetLife Guru s.r.o.](https://netlife.guru)
+Created and maintained by [NetLife Guru s.r.o.](https://dev.netlife.guru)
 
-- Documentation: [https://netlife.guru/docs/go/mapper](https://netlife.guru/docs/go/mapper)
+- Documentation: [https://dev.netlife.guru/docs/go/mapper](https://dev.netlife.guru/docs/go/mapper)
 - GitHub: [https://github.com/netlifeguru](https://github.com/netlifeguru)
 - Contact: [info@netlife.guru](mailto:info@netlife.guru)
 
